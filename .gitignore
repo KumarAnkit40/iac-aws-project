@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+tfplan
+tfplan.json
+
+# Linux
+*.log
+
+# Sensitive files
+terraform.tfvars
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
